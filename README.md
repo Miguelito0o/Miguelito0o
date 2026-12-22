@@ -1,6 +1,4 @@
 # 👋 Hi there! Welcome to my GitHub profile.  
----
-
 ## About Me
 - Computer Technician | Federal Institute of Education, Science and Technology of Ceará (IFCE) - Fortaleza (CE), Brazil. 
 - Biotechnology Student | Federal University of Ceará (UFC)
